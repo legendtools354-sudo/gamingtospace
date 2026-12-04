@@ -6,6 +6,7 @@ import { siteUrl } from './components/site';
 export const metadata = {
   metadataBase: new URL(siteUrl()),
   verification: { google: 'hDA3UX-mtwre9TYsx13BNkmkscNBsjmN4l_rabL0sag' },
+  other: { 'google-adsense-account': 'ca-pub-9289475005617693' },
   title: {
     default: 'GamingToSpace — Discover Small & Hidden Android Games',
     template: '%s | GamingToSpace',
