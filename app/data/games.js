@@ -951,7 +951,7 @@ export const GAMES = [
     playUrl: "https://play.google.com/store/apps/details?id=net.pixelrabbit.cs",
     icon: "https://lh3.googleusercontent.com/XUdszQAv5iK6g4QKBoWmqMVjYvqGUhfXPSWQHJVUm-gyMPHdL1HDVLedbf_zhUB7F_68b8g_bswgXdeAR4JfmZKX49iLKBlOYHnK",
     summary: "Die, loot and upgrade your way through bizarre side-scrolling stages where every failed run makes your next attempt stronger.",
-    description: "Life is a Roguelike is a adventure game for Android by PIXEL RABBIT LIMITED. Die, loot and upgrade your way through bizarre side-scrolling stages where every failed run makes your next attempt stronger.\n\nIt is driven by exploration and what happens next, so it suits players who like to follow a story or a mystery at their own pace.\n\nOn Google Play it sits in the 1,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 4.8 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install — we do not host APK files ourselves.",
+    description: "Life is a Roguelike is an adventure game for Android by PIXEL RABBIT LIMITED. Die, loot and upgrade your way through bizarre side-scrolling stages where every failed run makes your next attempt stronger.\n\nIt is driven by exploration and what happens next, so it suits players who like to follow a story or a mystery at their own pace.\n\nOn Google Play it sits in the 1,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 4.8 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install — we do not host APK files ourselves.",
     checked: "2026-10-27"
   },
   {
@@ -965,7 +965,7 @@ export const GAMES = [
     playUrl: "https://play.google.com/store/apps/details?id=com.obysfarm.adventure",
     icon: "https://lh3.googleusercontent.com/ZtP9At-apQYNObXU42EO0s45xSAtlnHAR8jrsq937a8mXHFQmexvdLNtwzOY297C1cepil85h7mvDCGR1iiUx6woVFwGulSWK2De",
     summary: "Jump, dash and hunt for secrets across colourful handcrafted worlds as Oby tries to restore peace to the Fruitimal Kingdom.",
-    description: "Oby Adventure: Platformer is a adventure game for Android by Oby's Farm. Jump, dash and hunt for secrets across colourful handcrafted worlds as Oby tries to restore peace to the Fruitimal Kingdom.\n\nIt is driven by exploration and what happens next, so it suits players who like to follow a story or a mystery at their own pace.\n\nOn Google Play it sits in the 10,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 3.2 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install — we do not host APK files ourselves.",
+    description: "Oby Adventure: Platformer is an adventure game for Android by Oby's Farm. Jump, dash and hunt for secrets across colourful handcrafted worlds as Oby tries to restore peace to the Fruitimal Kingdom.\n\nIt is driven by exploration and what happens next, so it suits players who like to follow a story or a mystery at their own pace.\n\nOn Google Play it sits in the 10,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 3.2 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install — we do not host APK files ourselves.",
     checked: "2026-10-27"
   },
   {
@@ -3248,6 +3248,34 @@ export const GAMES = [
     summary: "Aim every arrow yourself and lead your army against tyrant kingdoms, fort by fort.",
     description: "Bow & Arrow: Archery Game is an action game for Android by InningsStudio.com. Aim every arrow yourself and lead your army against tyrant kingdoms, fort by fort.\n\nYou drag to draw the bow, judge angle and power, and loose arrows whose arc is bent by gravity and wind, while your archers, swordsmen and stone thrower assault enemy forts alongside you. Headshots, shots lobbed over shield walls and well-timed dodges decide each siege as you fight through an Indian-inspired medieval world toward the tyrant's palace.\n\nOn Google Play it sits in the 5,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 4.14 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install \u2014 we do not host APK files ourselves.",
     checked: "2026-12-06",
+  },
+  {
+    slug: "azureal-space-endless-game",
+    title: "Azureal Space - Endless Game",
+    developer: "Yun Seven",
+    category: "Casual",
+    installs: "10,000+",
+    rating: 4.95,
+    package: "com.YunSeven.AzurealSpace",
+    playUrl: "https://play.google.com/store/apps/details?id=com.YunSeven.AzurealSpace&hl=en&gl=us",
+    icon: "https://play-lh.googleusercontent.com/XxC66jqft56oRkldsOg6E9PXUYkKMnCoB2oFnP0t13zr4GtX6i8gOSKK68afJclGpi8eCxKUtME5KxQDfU-11A=s0-br30",
+    summary: "Climb endlessly into space, collecting as many stars as you can on the way up.",
+    description: "Azureal Space - Endless Game is a casual game for Android by Yun Seven. Climb endlessly into space, collecting as many stars as you can on the way up.\n\nYou keep ascending through space, steering for the stars scattered along the climb and trying to push a little higher on every attempt. It is the kind of simple, one-more-go loop that fits a short break, with your star count and best height giving each run a clear target to beat.\n\nOn Google Play it sits in the 10,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 4.95 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install — we do not host APK files ourselves.",
+    checked: "2026-12-07",
+  },
+  {
+    slug: "mystery-farm-family-adventure",
+    title: "Mystery Farm: Family Adventure",
+    developer: "Crazy Panda FZCO",
+    category: "Adventure",
+    installs: "10,000+",
+    rating: 4.86,
+    package: "com.crazypanda.mysteryfarm",
+    playUrl: "https://play.google.com/store/apps/details?id=com.crazypanda.mysteryfarm&hl=en&gl=us",
+    icon: "https://play-lh.googleusercontent.com/Ovm-iZdQOeFtsRkwJFReQmF-MfE0nsMR9_kBvMmGw6BZ2r6ysU0cm296UW69ZfokU7uUz3uI7O2ZxOC3wiq5-A=s0-br30",
+    summary: "Solve small-town mysteries alongside a quirky family on their farm.",
+    description: "Mystery Farm: Family Adventure is an adventure game for Android by Crazy Panda FZCO. Solve small-town mysteries alongside a quirky family on their farm.\n\nYou work through small-town cases with the family, following clues around the farm and town as each mystery unfolds. The tone stays warm and light rather than grim, so it plays more like a cosy story adventure you can dip into chapter by chapter.\n\nOn Google Play it sits in the 10,000+ installs bracket, so it is still a small, lesser-known title compared with the chart-topping games in the same category. It holds a 4.86 rating on Google Play. GamingToSpace lists it here with a rewritten description and links you to its official Google Play page, where you can check the current size, requirements and reviews before you install — we do not host APK files ourselves.",
+    checked: "2026-12-07",
   },
 ];
 
