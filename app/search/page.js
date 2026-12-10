@@ -1,6 +1,8 @@
 import { GAMES } from '../data/games';
 import { GameCard } from '../components/GameCard';
 
+export const metadata = { title: 'Search games', robots: { index: false, follow: true } };
+
 export default function SearchPage({ searchParams }) {
   const q = (searchParams?.q || '').trim();
   const lower = q.toLowerCase();

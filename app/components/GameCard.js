@@ -23,11 +23,9 @@ export function GameCard({ game }) {
   );
 }
 
-export function AdSlot({ label = 'Advertisement' }) {
-  return (
-    <div className="ad-slot" role="complementary" aria-label={label}>
-      {label} — AdSense slot. Replace this placeholder with your AdSense ad unit after approval.
-      {/* To enable AdSense: add your publisher script in app/layout.js and replace this div with your <ins className="adsbygoogle"> unit. */}
-    </div>
-  );
+export function AdSlot() {
+  // No visible placeholder: empty/placeholder ad boxes make the site look
+  // under construction during AdSense review. Real ad units go here only
+  // after approval.
+  return null;
 }
