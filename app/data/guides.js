@@ -229,6 +229,155 @@ export const GUIDES = [
     closing:
       "None of this takes long — rating in context, five new reviews, a developer check, a permission glance, an official install, two honest minutes. It is the same discipline we apply to every listing on this site, scaled down to fit in your pocket. Small games will still surprise you; that is their charm. But they will surprise you pleasantly far more often once you stop installing them blind.",
   },
+  {
+    slug: "best-hidden-word-games-android",
+    title: "Best Hidden Word Games on Android Under 50,000 Downloads",
+    description:
+      "Six small Android word games with outstanding ratings and only a few thousand downloads each — crossword wheels, word search and vocabulary puzzles picked from real GamingToSpace listings.",
+    intro:
+      "Word games are where small Android developers quietly shine. The genre needs no 3D engine, no licensed characters and no server farm — just a good dictionary, a clever board and respect for the player's time. That is why some of the highest-rated games in our whole directory are word games almost nobody has downloaded. Every pick below has under 50,000 downloads on Google Play, most far fewer, and each one earned its place with a rating its tiny audience gave it, not with advertising. We verified the developer, rating and install bracket on the official listing and wrote these notes from what the games actually are.",
+    sections: [
+      {
+        heading: "Why word games age better than most small games",
+        paragraphs: [
+          "A small action game lives or dies on polish it may not be able to afford: frame rates, animation, sound. A word game lives on its puzzles, and puzzles do not date. A well-built crossword wheel is as satisfying in five years as it is today, and a word-search board never needs a graphics update. For players, that makes small word games unusually safe installs — what you see in the first session is what the game will still be in a year.",
+          "They also fit real life better than most genres. A word puzzle pauses itself: there is no timer punishing you for answering the door, no ranked match you abandon, no energy meter. That is why our word category is one of the largest on the site, and why its top ratings cluster so high — players finish sessions feeling calmer than they started, and they rate accordingly.",
+        ],
+      },
+      {
+        heading: "How to choose between them",
+        paragraphs: [
+          "Decide first which of the three word-game families you actually enjoy. Letter-wheel games ask you to build words from a fixed set of letters and reward vocabulary. Word-search games ask you to find hidden words in a grid and reward patience and scanning. Vocabulary games turn learning itself into the mechanic and suit players who want the session to leave something behind. The picks below cover all three, so start with the family, then let the rating break the tie.",
+          "One honest caution applies to every small game, word games included: ratings at 1,000 or 5,000 downloads come from a small, self-selected audience, so a perfect 5.0 means 'the people who found it loved it', not 'this is objectively flawless'. Read the newest reviews on the Play Store page before installing, and give the game the two-minute test — a good word game should have you solving, not tapping through menus, within the first minute.",
+        ],
+      },
+    ],
+    picks: [
+      { slug: "zen-spell-relax-word-puzzle", note: "A perfect 5.0 rating at 5,000+ downloads. Crossword and word-search puzzles built around a spinning letter wheel, styled to be calm rather than competitive — the pick for players who want a word game as a wind-down ritual." },
+      { slug: "word-connect-search", note: "Also rated a perfect 5.0, at 5,000+ downloads. It combines the two classic formats — connecting letters into words and hunting hidden words on the board — so it suits players who get bored with a single puzzle type." },
+      { slug: "bubble-vocab-bubble-word-jam", note: "Rated 4.97 at 10,000+ downloads, the most-installed pick here. You pop and merge word bubbles to clear each vocabulary jam, which makes it the most playful, least crossword-like option in this list." },
+      { slug: "word-search-meow-cat-puzzle", note: "Rated 4.93 at 5,000+ downloads. A gentle cat-themed word search with cosy stories between puzzles — choose it if you like a light narrative thread holding your sessions together." },
+      { slug: "wordwell", note: "Rated 4.91 at 5,000+ downloads. Positioned as brain training as much as a game: vocabulary-sharpening grids for players who want each session to feel like exercise for the mind." },
+      { slug: "hexa-word-relaxing-puzzle", note: "Rated 4.9 at 5,000+ downloads. Letter tiles arranged on a hexagonal board change the geometry of word-building — a good change of pace if square grids have gone stale for you." },
+    ],
+    closing:
+      "None of these games will ever top the Play Store charts, and that is exactly the point. They were built by small teams for the love of the format, they respect your time, and their few thousand players rate them like it. Pick the family that fits your habits, install from the official listing, and leave a review afterwards — at this size, your rating genuinely shapes whether the next player finds the game at all.",
+  },
+  {
+    slug: "best-hidden-board-and-card-games-android",
+    title: "Best Hidden Board and Card Games on Android You Have Not Played Yet",
+    description:
+      "Ludo, chess, Reversi, minesweeper, solitaire and rummy — small Android board and card games with near-perfect ratings and under 50,000 downloads, verified from real listings.",
+    intro:
+      "Board and card games are the oldest games in the world, and on Android they are also some of the most honest small games you can install. The rules were settled centuries ago, so a tiny developer cannot hide behind novelty — the app either plays a clean, fair game or it does not. The picks below all have under 50,000 downloads on Google Play and ratings their small audiences gave them for doing the classics properly. We verified each listing's developer, rating and install bracket by hand before including it.",
+    sections: [
+      {
+        heading: "What separates a good small board game from a bad one",
+        paragraphs: [
+          "Three things: rules fidelity, opponent quality and restraint. Rules fidelity means the game plays the version you expect — or tells you clearly where it differs, because regional variants of games like Ludo, rummy and checkers genuinely differ and silent surprises ruin matches. Opponent quality matters most in solo play: an AI that makes random moves teaches you nothing, while one that punishes your mistakes makes every session worth having. Restraint is the quiet one — a board game needs almost no permissions, no account and no constant connection, and the good small ones ask for none of those.",
+          "Online play is the one feature to weigh carefully at this size. A multiplayer board game with only a few thousand downloads can have empty lobbies at quiet hours, however good the game is. That is not a reason to avoid these picks — several are built for solo or same-device play — but it is a reason to check whether a game offers a strong offline mode before you commit to it as your daily match.",
+        ],
+      },
+      {
+        heading: "Solo, same-device or online: pick your table",
+        paragraphs: [
+          "If you play alone, choose games whose opponent is the computer and whose difficulty you can tune — Reversi, minesweeper and solitaire below are built exactly for that. If you play with family on one phone, same-device modes matter more than anything else, and the chess-and-checkers pick is designed for passing the phone across the table. If you want real opponents, the Ludo pick is the online option here, with matchmaking and a leaderboard — just expect the busiest tables at evening hours in its home region.",
+        ],
+      },
+    ],
+    picks: [
+      { slug: "afg-ludo", note: "A perfect 5.0 rating at 5,000+ downloads. Online Ludo with fast matchmaking, classic dice-race play and a global leaderboard — the social pick in this list, best played when its community is awake." },
+      { slug: "dama-chess-el-haj-brahim", note: "A perfect 5.0 rating at 5,000+ downloads. Checkers (Dama) and chess in one app, in 2D or 3D, against the computer or a friend on the same device — the family-table option." },
+      { slug: "reversi-dark-light", note: "A perfect 5.0 rating at only 1,000+ downloads. Pure Reversi against the AI: flip discs, control the corners, finish with the most pieces. The smallest audience here and a flawless score from it." },
+      { slug: "minesweeper-apex-no-guess", note: "A perfect 5.0 rating at 5,000+ downloads. Classic minesweeper with a promise most versions break: every board is solvable by logic alone, with no forced guesses. For purists, that single design decision is the whole game." },
+      { slug: "solitaire-days", note: "Rated 4.94 at 5,000+ downloads. TriPeaks solitaire stages with cat-themed magic powers and obstacles that grow tougher over time — solitaire as a progression game rather than a single endless deal." },
+      { slug: "gin-rummy-master-offline", note: "Rated 4.7 at 10,000+ downloads. Offline gin rummy against adjustable AI or in local multiplayer, with custom rules, scoring targets and progress stats — the pick for players who want to tune the game to their house rules." },
+    ],
+    closing:
+      "The classics do not need big budgets; they need care. These six small games show what that care looks like at a few thousand downloads — clean rules, honest opponents and no clutter between you and the board. Install from the official Play Store listing, play a full match before judging, and remember that at this size your review is part of the game's reputation, not a drop in an ocean.",
+  },
+  {
+    slug: "best-hidden-strategy-games-android",
+    title: "Best Hidden Strategy Games on Android Under 50,000 Downloads",
+    description:
+      "Hex-grid war, autobattlers, tower defence and castle strategy — small Android strategy games with strong ratings and under 50,000 downloads, picked from verified listings.",
+    intro:
+      "Strategy is the genre where small Android games punch furthest above their weight. A strategy game is mostly systems — units, resources, positioning, timing — and systems are cheap to build compared with graphics. A solo developer who understands those systems can out-design a studio spending a hundred times more on presentation. Every pick below has under 50,000 downloads on Google Play, and we verified the developer, rating and install bracket on each official listing before writing a word about it.",
+    sections: [
+      {
+        heading: "The four flavours of small strategy",
+        paragraphs: [
+          "Small strategy games on Android fall into four families, and knowing which one you enjoy saves a lot of disappointing installs. Turn-based tactics — hex grids, careful positioning, no clock — reward planning and punish haste. Autobattlers move the decision-making before the fight: you draft and arrange a team, then watch your preparation succeed or fail. Tower defence is about economy and placement against escalating waves. Castle and territory strategy is about momentum: taking ground, holding it, and deciding where the next push goes.",
+          "The picks below cover all four, deliberately. If you have only ever played one family, the cheapest experiment in mobile gaming is a highly rated small game from another — the install is free or nearly so, the session length is short, and at a few thousand downloads you are playing something its developer still actively cares about.",
+        ],
+      },
+      {
+        heading: "Reading a strategy game's rating honestly",
+        paragraphs: [
+          "Strategy ratings run lower than puzzle ratings across the whole Play Store, because losing a forty-minute campaign to one mistake makes players harsher reviewers than losing a two-minute puzzle. A 4.6 in strategy is a strong score; a 4.9 would be extraordinary. Judge these picks against their genre, not against the word games elsewhere on this site. Also check the newest reviews for balance complaints after updates — in a small strategy game, one patch can change everything, for better or worse, and recent reviews are where that shows up first.",
+        ],
+      },
+    ],
+    picks: [
+      { slug: "grand-front-ww2-hex-strategy", note: "Rated 4.69 at 5,000+ downloads, the highest-rated strategy game in our directory. Command Second World War forces on a hex grid, outmanoeuvring the enemy turn by turn — the pick for players who want real tactics with no clock." },
+      { slug: "snap-arena-autobattler-rpg", note: "Rated 4.68 at 10,000+ downloads. Draft a team and watch auto-battles play out in a fast arena RPG — all of the decision-making happens before the fight, which makes sessions short and rematches tempting." },
+      { slug: "defence-tower-idle-td-strategy", note: "Rated 4.64 at 1,000+ downloads. Defend your tower against ever-stronger waves by upgrading hero, skills and defences — tower defence with idle progression for players who like their strategy to accumulate between sessions." },
+      { slug: "auto-battle-got-me-killed", note: "Rated 4.47 at 10,000+ downloads. A roguelike about buildcrafting: auto combat, synergies, and the decision of when to extract and when to push deeper. The most experimental pick here, for players who enjoy systems colliding." },
+      { slug: "batomon-showdown", note: "Rated 4.32 at 10,000+ downloads. Assemble a team of creatures with complementary abilities and trainers, then compete in auto-battles — team composition is the whole game, so it rewards players who like planning a roster." },
+      { slug: "russ-vs-horde-castle-strategy", note: "Rated 4.11 at 5,000+ downloads. Send troops between castles to capture fortresses, upgrade strongholds and hold off endless horde waves — territory momentum in its simplest, most readable form." },
+    ],
+    closing:
+      "Strategy rewards the patient, and so does hunting for strategy games. These six will not appear on any chart, but each one offers a complete tactical idea executed by a small team that clearly understood it. Start with the family you know, then try one you do not — and when a small strategy game earns your respect, say so in a review, because in this genre a thoughtful review is worth more than a hundred silent installs.",
+  },
+  {
+    slug: "how-to-check-a-small-game-before-installing",
+    title: "Before You Install: A Five-Minute Safety and Quality Check for Small Android Games",
+    description:
+      "Permissions, data safety, developer history, review patterns and update cadence — the exact checks GamingToSpace runs on every listing, adapted for your own phone.",
+    intro:
+      "Small Android games are where the interesting discoveries live, but they are also where a careless install can cost you. A game with 2,000 downloads has no famous name protecting it, few reviews warning you, and sometimes a developer page that tells you nothing. The good news is that five minutes of checking separates almost every bad install from the good ones. This is the same discipline we apply to every listing on GamingToSpace — we record the developer, category, install bracket and rating exactly as Google Play shows them and reject far more games than we list — rewritten as a checklist you can run yourself.",
+    sections: [
+      {
+        heading: "1. Permissions should match the genre",
+        paragraphs: [
+          "Open the permissions list on the Play Store page and ask one question: does this game need this? A solitaire game needs almost nothing. A racing game might reasonably want network access for leaderboards. No small game needs your contacts, your SMS messages or the ability to record audio, and a request like that is not a grey area — it is a reason to close the page. Permissions are the single fastest quality signal on the store, because lazy and malicious developers both reveal themselves there first.",
+        ],
+        list: [
+          "Card, board, puzzle and word games: expect near-zero permissions",
+          "Network access is normal for leaderboards, multiplayer and ads",
+          "Contacts, SMS, call logs or microphone in a small game: walk away",
+          "Storage access for screenshots or saves can be legitimate — check why",
+        ],
+      },
+      {
+        heading: "2. Read the data safety section like a contract",
+        paragraphs: [
+          "Google requires every developer to declare what data the app collects and shares. Honest small developers write short, boring declarations: crash logs, maybe an advertising ID. Worry when the declaration is long, vague or surprising for the genre — a word game sharing your approximate location with third parties is telling you its real business model. The section takes under a minute to read and it is legally the developer's own statement, which makes it more reliable than anything in the marketing description above it.",
+        ],
+      },
+      {
+        heading: "3. Check the developer, not just the game",
+        paragraphs: [
+          "Tap through to the developer page. A real small developer usually has a consistent name, a working contact email, and either one carefully kept game or a small family of related ones. Warning signs are the opposite pattern: dozens of near-identical games with keyword-stuffed titles, a contact address that looks disposable, and descriptions copied between listings. Clones and template farms are exactly what we reject when building this directory, and you should reject them on your phone for the same reason — a developer who copies games will not maintain yours.",
+        ],
+      },
+      {
+        heading: "4. Read reviews for patterns, not stars",
+        paragraphs: [
+          "Ignore the average for a moment and read the five newest reviews plus the three most critical ones. You are looking for patterns: repeated mentions of ads after every level, crashes on a specific Android version, a paywall that arrives without warning, or — the good pattern — players describing specific levels and mechanics, which only happens when a game is actually being played. A small game whose critical reviews complain about difficulty is usually a real game. A small game whose reviews are all five stars with no detail is usually not.",
+        ],
+      },
+      {
+        heading: "5. Check the update date, then install from the official listing only",
+        paragraphs: [
+          "A game updated within the last year is alive; a game untouched for four years may still work, but it will not be fixed if your next Android update breaks it. Weigh that against the genre — a finished board game needs no updates, while an online game with no updates is a warning. Then install from the official Google Play listing and nowhere else. Every download button on GamingToSpace opens the developer's official page for this reason: Play Protect scans the app, updates arrive automatically, and you avoid the repackaged APK files that use obscure small games as camouflage for malware.",
+        ],
+      },
+    ],
+    closing:
+      "Five checks, five minutes: permissions, data safety, developer, review patterns, update date — then an official install and a two-minute honest trial. That routine is the difference between discovering small games and gambling on them. It is how this directory is built, listing by listing, and it works just as well in your pocket. The small games worth your time will pass it easily; the ones that fail were never going to respect your phone anyway.",
+  },
+
 ];
 
 export function getGuide(slug) {
