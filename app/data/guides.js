@@ -254,11 +254,11 @@ export const GUIDES = [
     ],
     picks: [
       { slug: "zen-spell-relax-word-puzzle", note: "A perfect 5.0 rating at 5,000+ downloads. Crossword and word-search puzzles built around a spinning letter wheel, styled to be calm rather than competitive — the pick for players who want a word game as a wind-down ritual." },
-      { slug: "word-connect-search", note: "Also rated a perfect 5.0, at 5,000+ downloads. It combines the two classic formats — connecting letters into words and hunting hidden words on the board — so it suits players who get bored with a single puzzle type." },
+      { slug: "word-connect-search", note: "Also rated a perfect 5.0, at only 1,000+ downloads. It combines the two classic formats — connecting letters into words and hunting hidden words on the board — so it suits players who get bored with a single puzzle type." },
       { slug: "bubble-vocab-bubble-word-jam", note: "Rated 4.97 at 10,000+ downloads, the most-installed pick here. You pop and merge word bubbles to clear each vocabulary jam, which makes it the most playful, least crossword-like option in this list." },
-      { slug: "word-search-meow-cat-puzzle", note: "Rated 4.93 at 5,000+ downloads. A gentle cat-themed word search with cosy stories between puzzles — choose it if you like a light narrative thread holding your sessions together." },
+      { slug: "word-search-meow-cat-puzzle", note: "Rated 4.93 at 10,000+ downloads. A gentle cat-themed word search with cosy stories between puzzles — choose it if you like a light narrative thread holding your sessions together." },
       { slug: "wordwell", note: "Rated 4.91 at 5,000+ downloads. Positioned as brain training as much as a game: vocabulary-sharpening grids for players who want each session to feel like exercise for the mind." },
-      { slug: "hexa-word-relaxing-puzzle", note: "Rated 4.9 at 5,000+ downloads. Letter tiles arranged on a hexagonal board change the geometry of word-building — a good change of pace if square grids have gone stale for you." },
+      { slug: "hexa-word-relaxing-puzzle", note: "Rated 4.9 at only 1,000+ downloads. Letter tiles arranged on a hexagonal board change the geometry of word-building — a good change of pace if square grids have gone stale for you." },
     ],
     closing:
       "None of these games will ever top the Play Store charts, and that is exactly the point. They were built by small teams for the love of the format, they respect your time, and their few thousand players rate them like it. Pick the family that fits your habits, install from the official listing, and leave a review afterwards — at this size, your rating genuinely shapes whether the next player finds the game at all.",
@@ -291,7 +291,7 @@ export const GUIDES = [
       { slug: "reversi-dark-light", note: "A perfect 5.0 rating at only 1,000+ downloads. Pure Reversi against the AI: flip discs, control the corners, finish with the most pieces. The smallest audience here and a flawless score from it." },
       { slug: "minesweeper-apex-no-guess", note: "A perfect 5.0 rating at 5,000+ downloads. Classic minesweeper with a promise most versions break: every board is solvable by logic alone, with no forced guesses. For purists, that single design decision is the whole game." },
       { slug: "solitaire-days", note: "Rated 4.94 at 5,000+ downloads. TriPeaks solitaire stages with cat-themed magic powers and obstacles that grow tougher over time — solitaire as a progression game rather than a single endless deal." },
-      { slug: "gin-rummy-master-offline", note: "Rated 4.7 at 10,000+ downloads. Offline gin rummy against adjustable AI or in local multiplayer, with custom rules, scoring targets and progress stats — the pick for players who want to tune the game to their house rules." },
+      { slug: "gin-rummy-master-offline", note: "Rated 4.7 at 5,000+ downloads. Offline gin rummy against adjustable AI or in local multiplayer, with custom rules, scoring targets and progress stats — the pick for players who want to tune the game to their house rules." },
     ],
     closing:
       "The classics do not need big budgets; they need care. These six small games show what that care looks like at a few thousand downloads — clean rules, honest opponents and no clutter between you and the board. Install from the official Play Store listing, play a full match before judging, and remember that at this size your review is part of the game's reputation, not a drop in an ocean.",
@@ -324,7 +324,7 @@ export const GUIDES = [
       { slug: "defence-tower-idle-td-strategy", note: "Rated 4.64 at 1,000+ downloads. Defend your tower against ever-stronger waves by upgrading hero, skills and defences — tower defence with idle progression for players who like their strategy to accumulate between sessions." },
       { slug: "auto-battle-got-me-killed", note: "Rated 4.47 at 10,000+ downloads. A roguelike about buildcrafting: auto combat, synergies, and the decision of when to extract and when to push deeper. The most experimental pick here, for players who enjoy systems colliding." },
       { slug: "batomon-showdown", note: "Rated 4.32 at 10,000+ downloads. Assemble a team of creatures with complementary abilities and trainers, then compete in auto-battles — team composition is the whole game, so it rewards players who like planning a roster." },
-      { slug: "russ-vs-horde-castle-strategy", note: "Rated 4.11 at 5,000+ downloads. Send troops between castles to capture fortresses, upgrade strongholds and hold off endless horde waves — territory momentum in its simplest, most readable form." },
+      { slug: "russ-vs-horde-castle-strategy", note: "Rated 4.11 at 10,000+ downloads. Send troops between castles to capture fortresses, upgrade strongholds and hold off endless horde waves — territory momentum in its simplest, most readable form." },
     ],
     closing:
       "Strategy rewards the patient, and so does hunting for strategy games. These six will not appear on any chart, but each one offers a complete tactical idea executed by a small team that clearly understood it. Start with the family you know, then try one you do not — and when a small strategy game earns your respect, say so in a review, because in this genre a thoughtful review is worth more than a hundred silent installs.",
