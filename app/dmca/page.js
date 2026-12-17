@@ -3,9 +3,9 @@ export default function Page() {
   return (
     <section className="card article">
       <h1>DMCA &amp; Copyright</h1>
-      <p>GamingToSpace respects copyright. We list games using factual listing information (title, developer, category, install bracket and rating) and our own rewritten descriptions, and we link only to official Google Play pages. We do not host games, APK files or copyrighted game assets for download.</p>
+      <p>GamingToSpace respects copyright. We list games using factual listing information (title, developer, category, install bracket and rating) and our own rewritten descriptions, and we link only to official Google Play pages. We do not host games or APK files for download. Each game's icon and title belong to its developer and are shown only to identify the listing; we do not use screenshots or other game artwork.</p>
       <h2>How to request removal</h2>
-      <p>If you are a copyright owner (or authorised to act for one) and believe a listing on GamingToSpace infringes your rights, send a notice via the <a href="/contact" style={{ color: '#2563eb' }}>Contact Us</a> page or to contact@gamingtospace.com including:</p>
+      <p>If you are a copyright owner (or authorised to act for one) and believe a listing on GamingToSpace infringes your rights, send a notice via the <a href="/contact" style={{ color: '#2563eb' }}>Contact Us</a> page including:</p>
       <ol>
         <li>Your name, company (if any), email address and a statement that you are authorised to act for the copyright owner.</li>
         <li>Identification of the copyrighted work and the exact GamingToSpace page URL you want removed.</li>

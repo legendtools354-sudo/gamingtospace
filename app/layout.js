@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Script from 'next/script';
 import './globals.css';
 import { siteUrl } from './components/site';
+import AdSenseScript from './components/AdSenseScript';
 
 export const metadata = {
   metadataBase: new URL(siteUrl()),
@@ -29,7 +30,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <Script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9289475005617693" crossOrigin="anonymous" strategy="afterInteractive" />
+        <AdSenseScript />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-MT4MNXC1JS" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-MT4MNXC1JS');`}

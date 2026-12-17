@@ -11,17 +11,21 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const category = CATEGORIES.find((c) => slugify(c) === params.slug);
   if (!category) return {};
+  const editorial = getCategoryEditorial(category);
   return {
     title: `${category} Games Under 50,000 Downloads`,
     description: `Discover small ${category.toLowerCase()} games for Android with under 50,000 downloads — original descriptions, honest choosing advice and official Google Play links.`,
     alternates: { canonical: `/category/${params.slug}` },
+    // Categories with only a game or two and no hand-written editorial are
+    // browsing aids for readers, not indexable pages.
+    robots: editorial ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
 export default function CategoryPage({ params }) {
   const category = CATEGORIES.find((c) => slugify(c) === params.slug);
   if (!category) notFound();
-  const games = gamesByCategory(params.slug);
+  const games = [...gamesByCategory(params.slug)].sort((a, b) => (b.rating || 0) - (a.rating || 0));
   const editorial = getCategoryEditorial(category);
   const rated = games.filter((g) => g.rating);
   const avg = rated.length ? (rated.reduce((s, g) => s + g.rating, 0) / rated.length).toFixed(2) : null;

@@ -31,6 +31,7 @@ export default function GuidePage({ params }) {
     description: guide.description,
     url: `${siteUrl()}/guides/${guide.slug}`,
     author: { '@type': 'Organization', name: 'GamingToSpace' },
+    ...(guide.updated ? { dateModified: guide.updated } : {}),
     publisher: { '@type': 'Organization', name: 'GamingToSpace' },
   };
   return (
@@ -41,6 +42,9 @@ export default function GuidePage({ params }) {
       </nav>
       <section className="card article">
         <h1 style={{ fontSize: 26, lineHeight: 1.25 }}>{guide.title}</h1>
+        <p style={{ color: '#6b7280', fontSize: 13, margin: '4px 0 10px' }}>
+          By the GamingToSpace editor{guide.updated ? ` • Updated ${guide.updated}` : ''} • Picks are verified listings from this directory; ratings and install brackets are as recorded on each game page.
+        </p>
         <p style={{ color: '#374151', fontSize: 16 }}>{guide.intro}</p>
         <AdSlot label="Advertisement" />
         {guide.sections.map((s, i) => (

@@ -5,7 +5,7 @@ import { GameCard, AdSlot } from './components/GameCard';
 
 export default function Home() {
   const popular = [...GAMES].filter((g) => g.rating).sort((a, b) => b.rating - a.rating).slice(0, 12);
-  const latest = GAMES.slice(0, 12);
+  const latest = [...GAMES].sort((a, b) => b.checked.localeCompare(a.checked)).slice(0, 12);
   return (
     <>
       <div className="hero">
@@ -32,8 +32,21 @@ export default function Home() {
       </section>
 
       <section className="card">
-        <h2>Games <Link className="view-all" href="/games">View all →</Link></h2>
-        <p className="sub">Discover the best small games</p>
+        <h2>Guides <Link className="view-all" href="/guides">All guides →</Link></h2>
+        <p className="sub">How we find small games, our best hidden picks, and how to judge any small game yourself</p>
+        <div className="guide-cards">
+          {GUIDES.map((g) => (
+            <Link key={g.slug} className="guide-card" href={`/guides/${g.slug}`}>
+              <h3>{g.title}</h3>
+              <p>{g.description}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="card">
+        <h2>Recently added <Link className="view-all" href="/games">View all →</Link></h2>
+        <p className="sub">The most recently verified additions to the directory</p>
         <div className="grid">{latest.map((g) => <GameCard key={g.slug} game={g} />)}</div>
       </section>
 
@@ -61,19 +74,6 @@ export default function Home() {
           rough; it often means focused. Browse by category, compare each game against its peers on its page, and use our guides
           below to judge like an editor. The next game on your phone does not have to be the one a chart chose for you.
         </p>
-      </section>
-
-      <section className="card">
-        <h2>Guides <Link className="view-all" href="/guides">All guides →</Link></h2>
-        <p className="sub">How we find small games, our best hidden picks, and how to judge any small game yourself</p>
-        <div className="guide-cards">
-          {GUIDES.map((g) => (
-            <Link key={g.slug} className="guide-card" href={`/guides/${g.slug}`}>
-              <h3>{g.title}</h3>
-              <p>{g.description}</p>
-            </Link>
-          ))}
-        </div>
       </section>
 
       <section className="card faq">

@@ -9,7 +9,7 @@ export const GUIDES = [
     description:
       "The full GamingToSpace method: where we look for small Android games, what we verify on every listing, what we reject, and how we keep the directory honest.",
     intro:
-      "Every game on GamingToSpace had to pass the same test: fewer than 50,000 downloads on Google Play, verified by hand, with a description we rewrote ourselves. That sounds simple, but the Play Store is not designed to help you find small games — its charts, search rankings and recommendations all push in the opposite direction, towards titles that already have millions of players. Finding the good small games takes a deliberate method. This guide explains exactly how we do it, so you can judge our listings for yourself — and borrow the method to go hunting on your own.",
+      "Every game on GamingToSpace had to pass the same test: fewer than 50,000 downloads on Google Play, verified against its Google Play listing, with a description we rewrote ourselves. That sounds simple, but the Play Store is not designed to help you find small games — its charts, search rankings and recommendations all push in the opposite direction, towards titles that already have millions of players. Finding the good small games takes a deliberate method. This guide explains exactly how we do it, so you can judge our listings for yourself — and borrow the method to go hunting on your own.",
     sections: [
       {
         heading: "Step 1: Start from the download brackets, not the charts",
@@ -56,7 +56,7 @@ export const GUIDES = [
       },
     ],
     closing:
-      "That is the whole method: bracket-first discovery, hand verification, original descriptions, aggressive rejection, and dates on everything. It is slower than scraping, and it is why the catalogue is dozens of games rather than thousands. If you use the same approach yourself — start from the 1,000+ bracket in a genre you love, verify before you download, and always install from the official listing — you will find games your friends have never heard of. Some of them will be the best games on your phone.",
+      "That is the whole method: bracket-first discovery, listing-by-listing verification, original descriptions, aggressive rejection, and dates on everything. It is slower than scraping, and it is why the catalogue is hundreds of games rather than tens of thousands. If you use the same approach yourself — start from the 1,000+ bracket in a genre you love, verify before you download, and always install from the official listing — you will find games your friends have never heard of. Some of them will be the best games on your phone.",
   },
   {
     slug: "best-hidden-puzzle-games-android",
@@ -64,7 +64,7 @@ export const GUIDES = [
     description:
       "Six small Android puzzle games with outstanding ratings and only a few thousand downloads each — matching, sorting and logic gems picked from real GamingToSpace listings.",
     intro:
-      "Puzzle is the easiest genre to make and the hardest to make well, which is why the small end of the Play Store is such a good hunting ground: thousands of developers have published their one good idea, and the best of them hold ratings that big studios would envy. Every game below is listed on GamingToSpace, sits under 50,000 downloads, and earns its place with a genuinely high public rating — the highest-rated of them has a perfect score with just 10,000+ installs. These are real listings with real numbers, checked by hand, and each one links to its official Google Play page. If your puzzle folder is full of the same five famous titles, start here.",
+      "Puzzle is the easiest genre to make and the hardest to make well, which is why the small end of the Play Store is such a good hunting ground: thousands of developers have published their one good idea, and the best of them hold ratings that big studios would envy. Every game below is listed on GamingToSpace, sits under 50,000 downloads, and earns its place with a genuinely high public rating — the highest-rated of them has a perfect score with just 10,000+ installs. These are real listings with real numbers, checked against their listings, and each one links to its official Google Play page. If your puzzle folder is full of the same five famous titles, start here.",
     sections: [
       {
         heading: "What 'hidden' actually means in this list",
@@ -123,7 +123,7 @@ export const GUIDES = [
     description:
       "Six small Android arcade games built for one more run — two of them rated a perfect 5.0 — picked from real GamingToSpace listings, all under 50,000 downloads.",
     intro:
-      "Arcade games are where small developers punch hardest. An arcade title does not need a world, a story or a server — it needs one mechanic that feels good in ten seconds and a score that makes you tap restart. That levels the field completely, and the proof is in the ratings below: two of the six games on this list hold a perfect 5.0 on Google Play, and none of them has more than 5,000 downloads in most cases. Every pick is a real GamingToSpace listing, verified by hand, linking to its official Play Store page. If you have five spare minutes and one free thumb, this list will use both.",
+      "Arcade games are where small developers punch hardest. An arcade title does not need a world, a story or a server — it needs one mechanic that feels good in ten seconds and a score that makes you tap restart. That levels the field completely, and the proof is in the ratings below: two of the six games on this list hold a perfect 5.0 on Google Play, and none of them has more than 5,000 downloads in most cases. Every pick is a real GamingToSpace listing, verified against its listing, linking to its official Play Store page. If you have five spare minutes and one free thumb, this list will use both.",
     sections: [
       {
         heading: "Why arcade is the best genre for hidden gems",
@@ -269,7 +269,7 @@ export const GUIDES = [
     description:
       "Ludo, chess, Reversi, minesweeper, solitaire and rummy — small Android board and card games with near-perfect ratings and under 50,000 downloads, verified from real listings.",
     intro:
-      "Board and card games are the oldest games in the world, and on Android they are also some of the most honest small games you can install. The rules were settled centuries ago, so a tiny developer cannot hide behind novelty — the app either plays a clean, fair game or it does not. The picks below all have under 50,000 downloads on Google Play and ratings their small audiences gave them for doing the classics properly. We verified each listing's developer, rating and install bracket by hand before including it.",
+      "Board and card games are the oldest games in the world, and on Android they are also some of the most honest small games you can install. The rules were settled centuries ago, so a tiny developer cannot hide behind novelty — the app either plays a clean, fair game or it does not. The picks below all have under 50,000 downloads on Google Play and ratings their small audiences gave them for doing the classics properly. We verified each listing's developer, rating and install bracket against Google Play before including it.",
     sections: [
       {
         heading: "What separates a good small board game from a bad one",
@@ -378,6 +378,153 @@ export const GUIDES = [
       "Five checks, five minutes: permissions, data safety, developer, review patterns, update date — then an official install and a two-minute honest trial. That routine is the difference between discovering small games and gambling on them. It is how this directory is built, listing by listing, and it works just as well in your pocket. The small games worth your time will pass it easily; the ones that fail were never going to respect your phone anyway.",
   },
 
+  {
+    slug: "what-274-small-android-games-taught-us-about-ratings",
+    title: "What 274 Small Android Games Taught Us About Play Store Ratings",
+    description:
+      "We analysed every game in the GamingToSpace directory: why the smallest games have the highest ratings, what a perfect 5.0 really means at 1,000 downloads, and which genres rate best.",
+    updated: "2026-12-17",
+    intro:
+      "GamingToSpace lists 274 Android games, every one of them under 50,000 downloads on Google Play when we checked it, between 24 October and 17 December 2026. That is a small dataset by Play Store standards, but it is an unusual one: almost nobody studies the bottom of the store, where a game can be excellent and still be installed by fewer people than live in a village. So we added up what our own directory actually shows. The headline is counter-intuitive — the smaller a game is, the higher it tends to be rated — and understanding why will make you a much better judge of every rating you see, on this site and everywhere else.",
+    sections: [
+      {
+        heading: "The directory in numbers",
+        paragraphs: [
+          "Of the 274 games, 246 show a public rating on Google Play and 28 do not yet — Google only publishes a rating once enough players have scored a game, so roughly one in ten small games is still unrated. Across the rated games the average score is 4.42 and the median is 4.51, which already tells you something: small games that survive long enough to be listed here are, on the whole, liked by the people who found them. Twelve games hold a perfect 5.0, 57 are rated 4.8 or higher, and only 33 fall below 4.0. Puzzle is by far our largest category with 65 games, followed by Word with 34; at the other end, some genres barely exist at this scale at all.",
+          "Treat these as a snapshot, not a law of nature. Ratings move as new players arrive, install brackets change, and every figure here was recorded on the checked date printed on each game page. What the snapshot can do is show patterns that a single listing never reveals.",
+        ],
+      },
+      {
+        heading: "Smaller games rate higher — and that is not magic",
+        paragraphs: [
+          "Split the directory by install bracket and a clear staircase appears. Games in the 1,000+ bracket average 4.62 across their 37 rated titles. The 5,000+ bracket averages 4.50. The 10,000+ bracket, our largest group with 159 games, averages 4.34. In other words, the least-downloaded games are the best rated, and the rating falls as the audience grows.",
+          "There are three honest explanations, and all three are probably true at once. First, early adopters are self-selected: the first thousand players of an obscure game found it because it matched a very specific taste, so they rate the match, not just the quality. Second, small samples swing high — a 5.0 built on a handful of reviews is one unhappy player away from 4.6. Third, growth brings mismatch: as a game reaches people who were never its audience, the average settles towards how the general public feels, which is always cooler than how its first fans felt. None of this makes small-game ratings fake. It makes them local — a measure of fit between a game and its first audience, which is exactly the information you need if you share that taste.",
+        ],
+      },
+      {
+        heading: "What a perfect 5.0 actually means",
+        paragraphs: [
+          "Twelve of our games hold a perfect 5.0 rating, and they are not evenly spread: three sit in the 1,000+ bracket, seven in the 5,000+ bracket, and only two have kept a perfect score at 10,000+ installs. That distribution is the whole lesson. A 5.0 at 1,000+ downloads means the first small audience loved it and nobody has disagreed yet. A 5.0 that survives to 10,000+ installs has withstood a much larger and more varied crowd, and deserves correspondingly more of your trust.",
+          "Our rule when we pick games for guides follows from this: we report the rating and the install bracket together, always, and we never treat a perfect score in the smallest bracket as proof of anything except promise. Promise is worth acting on — some of the best games on this site are 5.0-rated titles almost nobody has installed — but act on it as a scout, not as a believer. Install, play two honest minutes, and let your own reaction outrank the average.",
+        ],
+      },
+      {
+        heading: "Genres rate differently, so compare within them",
+        paragraphs: [
+          "Word games are the highest-rated substantial category in the directory, averaging 4.60 across 28 rated titles, with Board at 4.55 and Puzzle at 4.54 close behind. Casual games average 4.49 and Arcade 4.41. At the cooler end, Strategy averages 4.18, Card 4.24, Adventure 4.27, Action 4.28 and Simulation 4.29. These gaps are not a league table of developer talent. They reflect how forgiving each genre's audience is and how much can go wrong: a word game either accepts your word or it does not, while a strategy game can disappoint on balance, pacing, controls and difficulty all at once, and its players say so.",
+          "The practical consequence is that a 4.3 means different things in different rows of the store. In Strategy, 4.3 is above the local average and worth a look. In Word, 4.3 is well below what good small word games achieve, and you should ask why before installing. Every game page on GamingToSpace therefore shows the category average and the game's rank within its own category, because that local comparison is the only fair one.",
+        ],
+      },
+      {
+        heading: "The unrated tenth, and how to use all of this",
+        paragraphs: [
+          "Finally, the 28 unrated games. Twelve of them sit in the 1,000+ bracket, where being unrated is normal; nine are at 10,000+ installs, where it is more surprising and worth a closer look at the listing before you commit. Unrated does not mean bad — it means the evidence has not arrived. If you enjoy being first, those are your games, and rating them honestly afterwards is a genuine service to the next player.",
+          "So the method this dataset teaches is simple. Read every rating with its install bracket attached. Discount perfect scores in the smallest bracket and respect the ones that survive growth. Compare a game with its own genre, not with the whole store. And remember that a high rating on a tiny game is a signal about fit: if the game sounds like it was made for exactly your taste, the people who rated it 4.9 probably share that taste, and you have found the thing charts cannot show you.",
+        ],
+      },
+    ],
+    closing:
+      "We will keep adding verified listings and re-checking old ones, and this picture will shift as games grow, graduate past 50,000 downloads, or fade. That is fine. The point was never that small games are secretly better than big ones — it is that their numbers mean something different, and now you can read them properly.",
+  },
+  {
+    slug: "best-hidden-casual-and-simulation-games-android",
+    title: "Best Hidden Casual and Simulation Games on Android Under 50,000 Downloads",
+    description:
+      "Six calm, small Android games: picture merging, donut sorting, a cosy cat life, a farm diner and a tiny idle kingdom — all under 50,000 downloads with outstanding ratings.",
+    updated: "2026-12-17",
+    intro:
+      "Casual and simulation games are where small developers build the things big studios consider too gentle to monetise: a sorting puzzle with no timer shouting at you, a cat's quiet life, a farm that becomes a diner. Our directory holds 21 casual and 23 simulation games under 50,000 downloads, averaging 4.49 and 4.29 respectively, and the best of them share a quality the charts rarely reward — they respect your time. These six picks are the highest-rated examples we have verified, chosen for players who want progress without pressure.",
+    sections: [
+      {
+        heading: "How we chose these six",
+        paragraphs: [
+          "We ranked every casual and simulation listing by its Google Play rating, then read the survivors for variety: one perfect score, two near-perfect casual puzzles with different mechanics, and three simulations that each simulate something different — a life, a business and a kingdom. Every pick links to its official Play Store page, and the rating and install bracket shown are exactly what we recorded on the checked date. As always with small games, a high score in a small bracket is promise rather than proof, so treat the first session as your own review.",
+        ],
+      },
+      {
+        heading: "What to check before you settle in",
+        paragraphs: [
+          "Calm games are ruined by one thing more than any other: advertising that breaks the calm. Before committing to a casual or simulation title, read its three most recent critical reviews specifically for mentions of forced ads, energy timers and currencies that expire. A gentle game with an advert after every level is not gentle, whatever its rating says, and players in this genre are quick to report it. Also check whether progress saves automatically and resumes instantly — a simulation you cannot put down mid-action, or that punishes a week away, has misunderstood its own genre. The games above earned their ratings from audiences who value exactly this respect for their time, which is why their scores are a more meaningful signal here than in faster, louder categories.",
+        ],
+      },
+    ],
+    picks: [
+      { slug: "bubblosaic-picture-merge", note: "A perfect 5.0 at 5,000+ downloads, and the calmest game on this list: drag bubbles together to merge matching picture pieces and reveal cheerful underwater images, level by level. Choose it when you want a puzzle that feels like tidying a picture rather than beating a clock." },
+      { slug: "donuts-color-jam-sort-puzzle", note: "Rated 4.95 at 10,000+ downloads, so its score has survived a real audience. Sort colourful donuts into matching groups to clear each board; early puzzles settle in a few moves, later ones make you plan which colour to free first." },
+      { slug: "azureal-space-endless-game", note: "Also 4.95 at 10,000+ downloads, but a different mood entirely: climb endlessly into space collecting stars on the way up. It is the pick for players who want one simple, repeatable motion and a score to chase in short sessions." },
+      { slug: "a-cat-s-life", note: "The highest-rated simulation in our directory at 4.92 and 5,000+ downloads. Live a cosy cat life, make cat friends and wander a relaxing little world — a simulation of contentment rather than of business, and all the better for it." },
+      { slug: "farm-diner", note: "Rated 4.71 at 10,000+ downloads. Grow and harvest crops, then serve them as you build a farm and a restaurant at the same time, so the loop always has a next step: plant, harvest, cook, expand." },
+      { slug: "mini-mini-kingdom-idle-rpg", note: "Rated 4.63 at 5,000+ downloads. Grow a tiny idle kingdom, recruit heroes and let the realm earn while you are away — the pick for players who like their simulation to accumulate between short check-ins." },
+    ],
+    closing:
+      "None of these games will demand your evenings. That is their virtue. Install one, give it a quiet ten minutes, and notice whether your shoulders drop — in this genre, that physical reaction is a more reliable review than any star rating, including the ones we have quoted here.",
+  },
+  {
+    slug: "best-hidden-adventure-and-action-games-android",
+    title: "Best Hidden Adventure and Action Games on Android Under 50,000 Downloads",
+    description:
+      "Hidden-object mysteries, a sticker visual novel, a roguelike and a zombie FPS — six small Android adventure and action games with ratings up to 4.96, all under 50,000 downloads.",
+    updated: "2026-12-17",
+    intro:
+      "Adventure and action sit at opposite ends of the small-game store. Adventure rewards patience — hidden objects, slow stories, a mystery assembled clue by clue — while action rewards reflexes. Our directory lists 18 adventure games averaging 4.27 and 13 action games averaging 4.28, cooler averages than puzzle or word games, because both genres give players more to disagree with. That makes the standouts below genuinely stand out: each one holds a rating far above its genre's local average, at a download count where almost nobody has heard of it.",
+    sections: [
+      {
+        heading: "Two moods, one standard",
+        paragraphs: [
+          "We picked three adventures and three action games by rating within their own category, not across both, because a 4.8 adventure and a 4.8 action game have survived different kinds of scrutiny. The adventures lean on writing and observation; the action games live or die on whether their controls feel fair when you lose. Check the most recent reviews on each Play Store page before a long session — in these genres, a recent update can change the game more than the average rating suggests.",
+        ],
+      },
+      {
+        heading: "Reading the numbers in these genres",
+        paragraphs: [
+          "Adventure and action averages in our directory — 4.27 and 4.28 — are among the lowest we record, and that context matters when you judge the picks above. A 4.9 adventure is not merely good; it is more than half a star above what its genre usually achieves at this scale, which usually means the writing and pacing genuinely landed with its first audience. Likewise a 4.96 action game has survived the harshest test in mobile gaming: players blaming the controls, in public, with stars. The reverse also holds. An adventure or action game rated 4.1 is not automatically bad — it is near its local average — but at this download scale you have better options, and the local comparison on every game page will show you exactly where a title sits before you spend your time on it.",
+        ],
+      },
+    ],
+    picks: [
+      { slug: "lost-lands-12", note: "Rated 4.95 at 10,000+ downloads, the highest-rated adventure we list. A new chapter of the Lost Lands hidden-object story: search scenes, solve puzzles and follow the plot at reading pace rather than reflex pace." },
+      { slug: "sticker-mirage-visual-novel", note: "Rated 4.93 at 10,000+ downloads. A gentle visual novel where collecting stickers slowly reveals a dreamy story — the quietest game on this list, for players who want narrative without fail states." },
+      { slug: "new-york-mysteries-6", note: "Rated 4.9 at 10,000+ downloads. Journalist Laura James hunts a supernatural kidnapper through 1966 New York, in a hidden-object mystery packed with puzzles and mini-games; the most story-dense pick here." },
+      { slug: "zombie-fury-fps-survival", note: "Rated 4.96 at 10,000+ downloads, the highest-rated action game in our directory. First-person zombie survival in waves: positioning, timing and steady aim, in focused sessions rather than a long campaign." },
+      { slug: "sneaky-wolf", note: "Rated 4.86 at 5,000+ downloads, and the strangest action pick: raise your own wolf companion, watch it evolve, and explore and play together. Action with a pet at its centre instead of a weapon." },
+      { slug: "alien-defense-space-attack", note: "Rated 4.78 at 5,000+ downloads. Repel waves of alien attackers in a direct space-defence game — simple to understand, built around reacting well when the waves thicken." },
+    ],
+    closing:
+      "Pick by mood, not by score. On a tired evening, the visual novel will treat you better than the FPS; on a restless one, the reverse is true. Small games are honest about what they are, and these six are honest examples of their genres — which is why their first few thousand players rated them so highly.",
+  },
+  {
+    slug: "best-hidden-racing-and-sports-games-android",
+    title: "Best Hidden Racing and Sports Games on Android Under 50,000 Downloads",
+    description:
+      "A perfect-rated cricket management sim, archery, tennis, drift racing and arcade basketball — six small Android racing and sports games under 50,000 downloads.",
+    updated: "2026-12-17",
+    intro:
+      "Racing and sports are the thinnest shelves in our directory — nine racing games and fifteen sports games under 50,000 downloads — because licences, physics and online opponents are expensive, and small teams know it. What survives at this scale is focus: a cricket sim that cares about tactics, an archery game that cares about aim, a drift game that cares about the slide. The six picks below are the highest-rated racing and sports listings we have verified, and one of them holds a perfect score.",
+    sections: [
+      {
+        heading: "What small does well in sport",
+        paragraphs: [
+          "A small sports game cannot outspend a franchise, so it competes on one idea done properly: management depth, a single skill practised until it feels good, or physics with a personality. Judge these games the way their players do — by whether the core action, the shot, the drift, the tactical decision, feels right in the first two minutes. If it does, a small game like these will give you months of short sessions. If it does not, no feature list will save it.",
+        ],
+      },
+      {
+        heading: "Why the shelves are thin, and why that helps you",
+        paragraphs: [
+          "Only nine racing and fifteen sports games in our whole directory sit under 50,000 downloads, against 65 puzzle games. Licences cost money, believable physics costs money, and online opponents need servers that a two-person team cannot run for a thousand players. So small developers in these genres make a different bet: one mechanic, polished until it feels right, with no licence and no server. That constraint is your filter. When a tiny racing or sports game holds a rating above 4.6, it almost always means the single thing it does — the drift, the shot, the tactical call — feels genuinely good, because there is nothing else in the game to hide behind. Try the core action for two minutes and you will know whether its first audience was right.",
+        ],
+      },
+    ],
+    picks: [
+      { slug: "cricket-captain-2026", note: "A perfect 5.0 at 10,000+ downloads — a perfect score that has survived a real audience, which our ratings analysis shows is rare. Manage a cricket team through Tests, one-day and 20-over formats: squads, batting orders, bowling changes and tactics, for players who think like a captain." },
+      { slug: "captarget-archery", note: "Rated 4.87 at 10,000+ downloads. A relaxing archery game of tricky targets and steady progression, where the whole skill is aim, breath and release — sport reduced to one satisfying action." },
+      { slug: "tennis-legend-2026", note: "Rated 4.85 at 10,000+ downloads, and one of the newest listings we have checked. Play tennis matches and chase legend status point by point, in sessions short enough for a break." },
+      { slug: "basketball-play-arcade", note: "Rated 4.76 at 5,000+ downloads. Sink shot after shot in quick 3D arcade basketball rounds across different courts and timed modes — a high-score game wearing a sports kit." },
+      { slug: "gripless-drift-racing-game", note: "Rated 4.69 at 10,000+ downloads, the highest-rated racing game we list. Arcade drift physics with tyre grip and changing weather, built entirely around mastering the slide." },
+      { slug: "project-r-ultra-car-simulator", note: "Rated 4.47 at 10,000+ downloads, lower than the others and included for ambition: customise over 100 cars and cruise, drift and race through a large open world with missions, time trials and changing weather. Check recent reviews for how it runs on your phone." },
+    ],
+    closing:
+      "Small racing and sports games will not replace the franchises, and they are not trying to. They offer one skill, one sport, one idea, polished by a team small enough to care about nothing else. For a lot of players, that focus is not a compromise — it is the appeal.",
+  },
 ];
 
 export function getGuide(slug) {
